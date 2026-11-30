@@ -1349,6 +1349,35 @@
           "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
         }
       ]
+    },
+    {
+      "id": "event-6e5b2ed1e6fa",
+      "alarm_id": "alarm-73793d3a8878",
+      "alarm_name": "Untitled alarm",
+      "severity": "warning",
+      "event_type": "state_change",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "transition": "ok -> alerting",
+      "value": 7795.0,
+      "group": null,
+      "message": "Untitled alarm evaluated to 7795.",
+      "evaluated_window": {
+        "start_date": "2026-11-23 14:32:50",
+        "end_date": "2026-11-30 14:32:50"
+      },
+      "active_since_at": "2026-11-30T14:32:50.318433",
+      "active_duration_seconds": 0,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-30T14:32:50.318433",
+      "created_at": "2026-11-30T14:32:50.318433",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
     }
   ]
 }

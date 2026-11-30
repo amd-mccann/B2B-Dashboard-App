@@ -1888,8 +1888,10 @@ def normalize_alarm_config(config, existing_id=None):
     if rule_type not in ALARM_RULE_TYPES:
         raise ValueError(f"Unsupported alarm rule type: {rule_type}")
 
-    source = config.get("source")
-    if source not in DremioClient.REPORT_SOURCE_CONFIG:
+    source = str(config.get("source") or "").strip()
+    sync_dremio_advanced_sources()
+    supported_sources = set(DremioClient.REPORT_SOURCE_CONFIG) | set(get_advanced_sources_map())
+    if source not in supported_sources:
         raise ValueError(f"Unsupported alarm source: {source}")
 
     search = str(config.get("search") or "").strip()
@@ -1924,6 +1926,7 @@ def normalize_alarm_config(config, existing_id=None):
     active_duration_seconds = alarm_active_duration_seconds(active_since_at) if normalized_status in ALARM_ACTIVE_STATES else 0
     reminder_index = int(existing_state.get("next_reminder_index", 0) or 0)
 
+    resolved_source_timestamp_column = get_dremio_client()._report_source(source).get("timestamp_column", "")
     alarm = {
         "id": alarm_id,
         "name": str(config.get("name") or "Untitled alarm").strip()[:120] or "Untitled alarm",
@@ -1941,7 +1944,7 @@ def normalize_alarm_config(config, existing_id=None):
         "schedule": normalize_alarm_schedule(config.get("schedule")),
         "group_by": group_by,
         "freshness": {
-            "timestamp_column": str(freshness.get("timestamp_column") or "").strip() or DremioClient.REPORT_SOURCE_CONFIG[source]["timestamp_column"],
+            "timestamp_column": str(freshness.get("timestamp_column") or "").strip() or resolved_source_timestamp_column,
             "max_age_minutes": min(max(max_age_minutes, 1), 10080),
         },
         "notifications": normalize_alarm_notifications(config.get("notifications")),

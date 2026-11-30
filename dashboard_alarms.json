@@ -1,3 +1,69 @@
 {
-  "alarms": []
+  "alarms": [
+    {
+      "id": "alarm-73793d3a8878",
+      "name": "B2B All Errors",
+      "description": "",
+      "enabled": true,
+      "severity": "warning",
+      "rule_type": "threshold_count",
+      "source": "advanced-source-08d47160d7",
+      "search": "status_or_detail = \"FAILED\" or status_or_detail  CONTAINS \"Error\"",
+      "time_window": {
+        "amount": 1,
+        "unit": "week"
+      },
+      "condition": {
+        "operator": ">",
+        "threshold": 0.0,
+        "for_checks": 1,
+        "recovery_checks": 1
+      },
+      "repeat_notifications_without_status_change": true,
+      "schedule": {
+        "every": {
+          "amount": 1,
+          "unit": "minute"
+        }
+      },
+      "group_by": [],
+      "freshness": {
+        "timestamp_column": "event_ts",
+        "max_age_minutes": 30
+      },
+      "notifications": {
+        "channels": []
+      },
+      "state": {
+        "status": "alerting",
+        "last_value": 7795.0,
+        "last_group": null,
+        "last_message": "B2B All Errors evaluated to 7795.",
+        "last_evaluated_at": "2026-11-30T14:33:51.219016",
+        "last_triggered_at": "2026-11-30T14:32:50.318433",
+        "active_since_at": "2026-11-30T14:32:50.318433",
+        "active_duration_seconds": 60,
+        "last_active_duration_seconds": 0,
+        "last_recovered_at": null,
+        "next_reminder_index": 0,
+        "next_reminder_due_at": "2026-11-30T15:02:50.318433",
+        "reminder_schedule_minutes": [
+          30,
+          60,
+          120,
+          240,
+          480,
+          1440
+        ],
+        "last_notification_event_type": "state_change",
+        "last_notification_at": "2026-11-30T14:32:50.318433",
+        "consecutive_failures": 2,
+        "consecutive_recoveries": 0,
+        "error": "",
+        "last_error_at": null
+      },
+      "updated_at": "2026-11-30T14:34:04.508595",
+      "created_at": "2026-11-30T14:30:48.493066"
+    }
+  ]
 }
