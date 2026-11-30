@@ -1,0 +1,37 @@
+{
+  "destinations": [
+    {
+      "id": "sean -test",
+      "type": "internet_mx",
+      "name": "Sean Test",
+      "enabled": true,
+      "host": "",
+      "port": 25,
+      "security": "none",
+      "auth": {
+        "type": "none",
+        "username_env": "",
+        "password_env": ""
+      },
+      "from": {
+        "email": "b2b-dashboard-alerts@company.com",
+        "name": "B2B Dashboard Alerts"
+      },
+      "tls": {
+        "verify": true,
+        "ca_bundle_env": ""
+      },
+      "allowed_domains": [],
+      "timeout_seconds": 15
+    }
+  ],
+  "recipient_groups": [
+    {
+      "id": "alarm-test",
+      "name": "Alarm Test Recipient",
+      "emails": [
+        "mccann@amd.com"
+      ]
+    }
+  ]
+}

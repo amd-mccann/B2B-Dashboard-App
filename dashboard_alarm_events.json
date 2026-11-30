@@ -1,0 +1,1354 @@
+{
+  "events": [
+    {
+      "id": "event-b46bb2185622",
+      "alarm_id": "alarm-fd37d6e77f23",
+      "alarm_name": "B2B Transaction Errors Detected",
+      "severity": "warning",
+      "previous_state": "not_evaluated",
+      "new_state": "ok",
+      "value": 0.0,
+      "group": null,
+      "message": "B2B Transaction Errors Detected evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-11-13 16:35:52",
+        "end_date": "2026-11-13 16:40:52"
+      },
+      "created_at": "2026-11-13T16:40:52.917266"
+    },
+    {
+      "id": "event-9005ecfe98eb",
+      "alarm_id": "alarm-fd37d6e77f23",
+      "alarm_name": "B2B Transaction Errors Detected",
+      "severity": "warning",
+      "previous_state": "not_evaluated",
+      "new_state": "ok",
+      "value": 0.0,
+      "group": null,
+      "message": "B2B Transaction Errors Detected evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-11-13 16:35:54",
+        "end_date": "2026-11-13 16:40:54"
+      },
+      "created_at": "2026-11-13T16:40:54.479149"
+    },
+    {
+      "id": "event-dfad0012b0c9",
+      "alarm_id": "alarm-fd37d6e77f23",
+      "alarm_name": "B2B Transaction Errors Detected",
+      "severity": "warning",
+      "previous_state": "not_evaluated",
+      "new_state": "ok",
+      "value": 0.0,
+      "group": null,
+      "message": "B2B Transaction Errors Detected evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-11-13 16:35:55",
+        "end_date": "2026-11-13 16:40:55"
+      },
+      "created_at": "2026-11-13T16:40:55.109337"
+    },
+    {
+      "id": "event-e971ce8a3f18",
+      "alarm_id": "alarm-fd37d6e77f23",
+      "alarm_name": "B2B Transaction Errors Detected",
+      "severity": "warning",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "value": 149.0,
+      "group": null,
+      "message": "B2B Transaction Errors Detected evaluated to 149.",
+      "evaluated_window": {
+        "start_date": "2026-11-06 16:41:23",
+        "end_date": "2026-11-13 16:41:23"
+      },
+      "created_at": "2026-11-13T16:41:23.019831"
+    },
+    {
+      "id": "event-035bfd4ac48c",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "previous_state": "not_evaluated",
+      "new_state": "ok",
+      "value": 0.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-11-24 11:38:07",
+        "end_date": "2026-11-24 11:43:07"
+      },
+      "created_at": "2026-11-24T11:43:07.369426",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-9b8adf29c7c3",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "value": 227.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 227.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 11:43:36",
+        "end_date": "2026-11-24 11:43:36"
+      },
+      "created_at": "2026-11-24T11:43:36.718412",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-471ca08c3184",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "previous_state": "not_evaluated",
+      "new_state": "ok",
+      "value": 0.0,
+      "group": null,
+      "message": "Eprod XSJ Failures evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 11:44:37",
+        "end_date": "2026-11-24 11:44:37"
+      },
+      "created_at": "2026-11-24T11:44:37.379199",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-32638acfa8cb",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "value": 378.0,
+      "group": null,
+      "message": "Eprod XSJ Failures evaluated to 378.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 11:45:48",
+        "end_date": "2026-11-24 11:45:48"
+      },
+      "created_at": "2026-11-24T11:45:48.106148",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-b736cb5b78b7",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "previous_state": "alerting",
+      "new_state": "ok",
+      "value": 0.0,
+      "group": null,
+      "message": "Eprod XSJ Failures evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-11-24 11:55:38",
+        "end_date": "2026-11-24 12:00:38"
+      },
+      "created_at": "2026-11-24T12:00:38.223194",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-40c3b468327f",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "previous_state": "alerting",
+      "new_state": "ok",
+      "value": 0.0,
+      "group": null,
+      "message": "Eprod XSJ Failures evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-11-24 11:55:38",
+        "end_date": "2026-11-24 12:00:38"
+      },
+      "created_at": "2026-11-24T12:00:38.413623",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-8c99ba7453c6",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "previous_state": "alerting",
+      "new_state": "ok",
+      "value": 0.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-11-24 11:56:11",
+        "end_date": "2026-11-24 12:01:11"
+      },
+      "created_at": "2026-11-24T12:01:11.225544",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-2f992182a727",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "state_change",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "transition": "ok -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 223.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 12:12:16",
+        "end_date": "2026-11-24 12:12:16"
+      },
+      "active_since_at": "2026-11-24T12:12:16.683848",
+      "active_duration_seconds": 0,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-24T12:12:16.683848",
+      "created_at": "2026-11-24T12:12:16.683848",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-20f4aca41fad",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "recovery",
+      "previous_state": "alerting",
+      "new_state": "ok",
+      "transition": "alerting -> ok",
+      "value": 0.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-11-24 12:07:50",
+        "end_date": "2026-11-24 12:12:50"
+      },
+      "active_since_at": "2026-11-24T12:12:16.683848",
+      "active_duration_seconds": 33,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-24T12:12:50.019815",
+      "created_at": "2026-11-24T12:12:50.019815",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-e53a5b4eddc8",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "state_change",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "transition": "ok -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 223.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 13:41:33",
+        "end_date": "2026-11-24 13:41:33"
+      },
+      "active_since_at": "2026-11-24T13:41:33.114726",
+      "active_duration_seconds": 0,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-24T13:41:33.114726",
+      "created_at": "2026-11-24T13:41:33.114726",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-b0bdde0e9b56",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "state_change",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "transition": "ok -> alerting",
+      "value": 378.0,
+      "group": null,
+      "message": "Eprod XSJ Failures evaluated to 378.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 13:41:34",
+        "end_date": "2026-11-24 13:41:34"
+      },
+      "active_since_at": "2026-11-24T13:41:34.265598",
+      "active_duration_seconds": 0,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-24T13:41:34.265598",
+      "created_at": "2026-11-24T13:41:34.265598",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-4994f577f03e",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "state_change",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "transition": "ok -> alerting",
+      "value": 378.0,
+      "group": null,
+      "message": "Eprod XSJ Failures evaluated to 378.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 13:41:34",
+        "end_date": "2026-11-24 13:41:34"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 0,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-24T13:41:34.267600",
+      "created_at": "2026-11-24T13:41:34.267600",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-b6e37d07f5ac",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 14:11:42",
+        "end_date": "2026-11-24 14:11:42"
+      },
+      "active_since_at": "2026-11-24T13:41:33.114726",
+      "active_duration_seconds": 1808,
+      "active_duration_human": "30m",
+      "last_evaluated_at": "2026-11-24T14:11:42.001687",
+      "created_at": "2026-11-24T14:11:42.001687",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-7f809545c904",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 14:11:45",
+        "end_date": "2026-11-24 14:11:45"
+      },
+      "active_since_at": "2026-11-24T13:41:33.114726",
+      "active_duration_seconds": 1812,
+      "active_duration_human": "30m",
+      "last_evaluated_at": "2026-11-24T14:11:45.275420",
+      "created_at": "2026-11-24T14:11:45.275420",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-2bb5f9728af2",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 377.0,
+      "group": null,
+      "message": "Eprod XSJ Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 14:11:43",
+        "end_date": "2026-11-24 14:11:43"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 1809,
+      "active_duration_human": "30m",
+      "last_evaluated_at": "2026-11-24T14:11:43.504380",
+      "created_at": "2026-11-24T14:11:43.504380",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-bdaa2d817a42",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 377.0,
+      "group": null,
+      "message": "Eprod XSJ Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 14:11:47",
+        "end_date": "2026-11-24 14:11:47"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 1812,
+      "active_duration_human": "30m",
+      "last_evaluated_at": "2026-11-24T14:11:47.074643",
+      "created_at": "2026-11-24T14:11:47.074643",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-3c25a60c21c5",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "recovery",
+      "previous_state": "alerting",
+      "new_state": "ok",
+      "transition": "alerting -> ok",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 223.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 14:21:41",
+        "end_date": "2026-11-24 14:21:41"
+      },
+      "active_since_at": "2026-11-24T13:41:33.114726",
+      "active_duration_seconds": 2408,
+      "active_duration_human": "40m",
+      "last_evaluated_at": "2026-11-24T14:21:41.147484",
+      "created_at": "2026-11-24T14:21:41.147484",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-a1ff164c51b3",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "recovery",
+      "previous_state": "alerting",
+      "new_state": "ok",
+      "transition": "alerting -> ok",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 223.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 14:23:05",
+        "end_date": "2026-11-24 14:23:05"
+      },
+      "active_since_at": "2026-11-24T13:41:33.114726",
+      "active_duration_seconds": 2492,
+      "active_duration_human": "41m",
+      "last_evaluated_at": "2026-11-24T14:23:05.488116",
+      "created_at": "2026-11-24T14:23:05.488116",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-36cb87b5cc17",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "recovery",
+      "previous_state": "alerting",
+      "new_state": "ok",
+      "transition": "alerting -> ok",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 223.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 14:23:07",
+        "end_date": "2026-11-24 14:23:07"
+      },
+      "active_since_at": "2026-11-24T13:41:33.114726",
+      "active_duration_seconds": 2494,
+      "active_duration_human": "41m",
+      "last_evaluated_at": "2026-11-24T14:23:07.493306",
+      "created_at": "2026-11-24T14:23:07.493306",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-5a102d26e758",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "state_change",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "transition": "ok -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 223.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 14:23:08",
+        "end_date": "2026-11-24 14:23:08"
+      },
+      "active_since_at": "2026-11-24T14:23:08.410581",
+      "active_duration_seconds": 0,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-24T14:23:08.410581",
+      "created_at": "2026-11-24T14:23:08.410581",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-88e4a2efafcd",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 377.0,
+      "group": null,
+      "message": "Eprod XSJ Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 14:41:58",
+        "end_date": "2026-11-24 14:41:58"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 3624,
+      "active_duration_human": "1h 0m",
+      "last_evaluated_at": "2026-11-24T14:41:58.937246",
+      "created_at": "2026-11-24T14:41:58.937246",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-3937230ae9b7",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 14:53:40",
+        "end_date": "2026-11-24 14:53:40"
+      },
+      "active_since_at": "2026-11-24T14:23:08.410581",
+      "active_duration_seconds": 1832,
+      "active_duration_human": "30m",
+      "last_evaluated_at": "2026-11-24T14:53:40.998128",
+      "created_at": "2026-11-24T14:53:40.998128",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-9096babf0039",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 14:53:41",
+        "end_date": "2026-11-24 14:53:41"
+      },
+      "active_since_at": "2026-11-24T14:23:08.410581",
+      "active_duration_seconds": 1832,
+      "active_duration_human": "30m",
+      "last_evaluated_at": "2026-11-24T14:53:41.374732",
+      "created_at": "2026-11-24T14:53:41.374732",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-1180eddaba65",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "recovery",
+      "previous_state": "alerting",
+      "new_state": "ok",
+      "transition": "alerting -> ok",
+      "value": 0.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-11-24 14:54:25",
+        "end_date": "2026-11-24 14:59:25"
+      },
+      "active_since_at": "2026-11-24T14:23:08.410581",
+      "active_duration_seconds": 2177,
+      "active_duration_human": "36m",
+      "last_evaluated_at": "2026-11-24T14:59:25.915907",
+      "created_at": "2026-11-24T14:59:25.915907",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-07e1a18bc0e3",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "state_change",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "transition": "ok -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 223.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:01:42",
+        "end_date": "2026-11-24 15:01:42"
+      },
+      "active_since_at": "2026-11-24T15:01:42.383723",
+      "active_duration_seconds": 0,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-24T15:01:42.383723",
+      "created_at": "2026-11-24T15:01:42.383723",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-15d8dec38559",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "state_change",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "transition": "ok -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures evaluated to 223.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:01:42",
+        "end_date": "2026-11-24 15:01:42"
+      },
+      "active_since_at": "2026-11-24T15:01:42.476083",
+      "active_duration_seconds": 0,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-24T15:01:42.476083",
+      "created_at": "2026-11-24T15:01:42.476083",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-1c804b0c9381",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:08:11",
+        "end_date": "2026-11-24 15:08:11"
+      },
+      "active_since_at": "2026-11-24T15:01:42.476083",
+      "active_duration_seconds": 388,
+      "active_duration_human": "6m",
+      "last_evaluated_at": "2026-11-24T15:08:11.184426",
+      "created_at": "2026-11-24T15:08:11.184426",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-d9ff48b18940",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:09:21",
+        "end_date": "2026-11-24 15:09:21"
+      },
+      "active_since_at": "2026-11-24T15:01:42.476083",
+      "active_duration_seconds": 459,
+      "active_duration_human": "7m",
+      "last_evaluated_at": "2026-11-24T15:09:21.852141",
+      "created_at": "2026-11-24T15:09:21.852141",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-62c415e2f8e0",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 377.0,
+      "group": null,
+      "message": "Eprod XSJ Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:09:22",
+        "end_date": "2026-11-24 15:09:22"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 5268,
+      "active_duration_human": "1h 27m",
+      "last_evaluated_at": "2026-11-24T15:09:22.611042",
+      "created_at": "2026-11-24T15:09:22.611042",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-8643178da0e0",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:10:25",
+        "end_date": "2026-11-24 15:10:25"
+      },
+      "active_since_at": "2026-11-24T15:01:42.476083",
+      "active_duration_seconds": 523,
+      "active_duration_human": "8m",
+      "last_evaluated_at": "2026-11-24T15:10:25.855826",
+      "created_at": "2026-11-24T15:10:25.855826",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-4b618e8dbabd",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 377.0,
+      "group": null,
+      "message": "Eprod XSJ Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:10:26",
+        "end_date": "2026-11-24 15:10:26"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 5332,
+      "active_duration_human": "1h 28m",
+      "last_evaluated_at": "2026-11-24T15:10:26.991005",
+      "created_at": "2026-11-24T15:10:26.991005",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-0b50b9cf3074",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:11:31",
+        "end_date": "2026-11-24 15:11:31"
+      },
+      "active_since_at": "2026-11-24T15:01:42.476083",
+      "active_duration_seconds": 588,
+      "active_duration_human": "9m",
+      "last_evaluated_at": "2026-11-24T15:11:31.375054",
+      "created_at": "2026-11-24T15:11:31.375054",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-ed2e3f237f90",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 377.0,
+      "group": null,
+      "message": "Eprod XSJ Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:11:32",
+        "end_date": "2026-11-24 15:11:32"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 5398,
+      "active_duration_human": "1h 29m",
+      "last_evaluated_at": "2026-11-24T15:11:32.928577",
+      "created_at": "2026-11-24T15:11:32.928577",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-432a961abcce",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:12:36",
+        "end_date": "2026-11-24 15:12:36"
+      },
+      "active_since_at": "2026-11-24T15:01:42.476083",
+      "active_duration_seconds": 654,
+      "active_duration_human": "10m",
+      "last_evaluated_at": "2026-11-24T15:12:36.618167",
+      "created_at": "2026-11-24T15:12:36.618167",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-603315d2bc62",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 377.0,
+      "group": null,
+      "message": "Eprod XSJ Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:12:37",
+        "end_date": "2026-11-24 15:12:37"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 5463,
+      "active_duration_human": "1h 31m",
+      "last_evaluated_at": "2026-11-24T15:12:37.826701",
+      "created_at": "2026-11-24T15:12:37.826701",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-aafe6b29f594",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:14:41",
+        "end_date": "2026-11-24 15:14:41"
+      },
+      "active_since_at": "2026-11-24T15:01:42.476083",
+      "active_duration_seconds": 779,
+      "active_duration_human": "12m",
+      "last_evaluated_at": "2026-11-24T15:14:41.673550",
+      "created_at": "2026-11-24T15:14:41.673550",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-f74e67f07f48",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 377.0,
+      "group": null,
+      "message": "Eprod XSJ Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:14:42",
+        "end_date": "2026-11-24 15:14:42"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 5588,
+      "active_duration_human": "1h 33m",
+      "last_evaluated_at": "2026-11-24T15:14:42.778201",
+      "created_at": "2026-11-24T15:14:42.778201",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-35d927717d04",
+      "alarm_id": "alarm-dd31d6a2c53e",
+      "alarm_name": "B2B Scenarios Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 223.0,
+      "group": null,
+      "message": "B2B Scenarios Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:15:45",
+        "end_date": "2026-11-24 15:15:45"
+      },
+      "active_since_at": "2026-11-24T15:01:42.476083",
+      "active_duration_seconds": 843,
+      "active_duration_human": "14m",
+      "last_evaluated_at": "2026-11-24T15:15:45.827628",
+      "created_at": "2026-11-24T15:15:45.827628",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-c14c34af5240",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 377.0,
+      "group": null,
+      "message": "Eprod XSJ Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:15:46",
+        "end_date": "2026-11-24 15:15:46"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 5652,
+      "active_duration_human": "1h 34m",
+      "last_evaluated_at": "2026-11-24T15:15:46.891171",
+      "created_at": "2026-11-24T15:15:46.891171",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-e56ed054a6f6",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 377.0,
+      "group": null,
+      "message": "Eprod XSJ Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:16:50",
+        "end_date": "2026-11-24 15:16:50"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 5715,
+      "active_duration_human": "1h 35m",
+      "last_evaluated_at": "2026-11-24T15:16:50.055143",
+      "created_at": "2026-11-24T15:16:50.055143",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-9ee85a74c680",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "reminder",
+      "previous_state": "alerting",
+      "new_state": "alerting",
+      "transition": "alerting -> alerting",
+      "value": 377.0,
+      "group": null,
+      "message": "Eprod XSJ Failures remains alerting.",
+      "evaluated_window": {
+        "start_date": "2026-10-20 15:17:54",
+        "end_date": "2026-11-24 15:17:54"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 5779,
+      "active_duration_human": "1h 36m",
+      "last_evaluated_at": "2026-11-24T15:17:53.999764",
+      "created_at": "2026-11-24T15:17:53.999764",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-d12c7ccdb066",
+      "alarm_id": "alarm-0bf8662945de",
+      "alarm_name": "Eprod XSJ Failures",
+      "severity": "warning",
+      "event_type": "recovery",
+      "previous_state": "alerting",
+      "new_state": "ok",
+      "transition": "alerting -> ok",
+      "value": 0.0,
+      "group": null,
+      "message": "Eprod XSJ Failures evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-11-24 15:13:22",
+        "end_date": "2026-11-24 15:18:22"
+      },
+      "active_since_at": "2026-11-24T13:41:34.267600",
+      "active_duration_seconds": 5808,
+      "active_duration_human": "1h 36m",
+      "last_evaluated_at": "2026-11-24T15:18:22.945701",
+      "created_at": "2026-11-24T15:18:22.945701",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-9eb0ed96f305",
+      "alarm_id": "alarm-37268a989097",
+      "alarm_name": "Eprod XAP Failures",
+      "severity": "warning",
+      "event_type": "evaluation_error",
+      "previous_state": "ok",
+      "new_state": "ok",
+      "transition": "ok -> ok",
+      "value": null,
+      "group": null,
+      "message": "The data query took too long to finish. Try a shorter timespan, a smaller limit, or a more specific backend filter.",
+      "evaluated_window": null,
+      "active_since_at": null,
+      "active_duration_seconds": 0,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-24T16:10:53.372778",
+      "created_at": "2026-11-24T16:10:53.372778",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-ed1790c563ac",
+      "alarm_id": "alarm-37268a989097",
+      "alarm_name": "Eprod XAP Failures",
+      "severity": "warning",
+      "event_type": "evaluation_error",
+      "previous_state": "ok",
+      "new_state": "ok",
+      "transition": "ok -> ok",
+      "value": null,
+      "group": null,
+      "message": "The data query took too long to finish. Try a shorter timespan, a smaller limit, or a more specific backend filter.",
+      "evaluated_window": null,
+      "active_since_at": null,
+      "active_duration_seconds": 0,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-24T16:10:54.438383",
+      "created_at": "2026-11-24T16:10:54.438383",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-90af5f57cfae",
+      "alarm_id": "alarm-faada00ceaff",
+      "alarm_name": "B2B Scenarios Errors",
+      "severity": "warning",
+      "event_type": "state_change",
+      "previous_state": "ok",
+      "new_state": "alerting",
+      "transition": "ok -> alerting",
+      "value": 24691.0,
+      "group": null,
+      "message": "B2B Scenarios Errors evaluated to 24691.",
+      "evaluated_window": {
+        "start_date": "2026-09-16 14:42:39",
+        "end_date": "2026-11-25 14:42:39"
+      },
+      "active_since_at": "2026-11-25T14:42:39.315080",
+      "active_duration_seconds": 0,
+      "active_duration_human": "0m",
+      "last_evaluated_at": "2026-11-25T14:42:39.315080",
+      "created_at": "2026-11-25T14:42:39.315080",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    },
+    {
+      "id": "event-2e7cda8ddc0d",
+      "alarm_id": "alarm-faada00ceaff",
+      "alarm_name": "B2B Scenarios Errors",
+      "severity": "warning",
+      "event_type": "recovery",
+      "previous_state": "alerting",
+      "new_state": "ok",
+      "transition": "alerting -> ok",
+      "value": 0.0,
+      "group": null,
+      "message": "B2B Scenarios Errors evaluated to 0.",
+      "evaluated_window": {
+        "start_date": "2026-11-25 14:37:43",
+        "end_date": "2026-11-25 14:47:43"
+      },
+      "active_since_at": "2026-11-25T14:42:39.315080",
+      "active_duration_seconds": 304,
+      "active_duration_human": "5m",
+      "last_evaluated_at": "2026-11-25T14:47:43.519551",
+      "created_at": "2026-11-25T14:47:43.519551",
+      "notifications": [
+        {
+          "type": "email",
+          "status": "skipped",
+          "reason": "Alarm notifications are disabled by ALARM_NOTIFICATIONS_ENABLED"
+        }
+      ]
+    }
+  ]
+}

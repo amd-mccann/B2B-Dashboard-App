@@ -1,0 +1,651 @@
+{
+  "widgets": [
+    {
+      "id": "widget-07e69f8b6f64",
+      "title": "SAP Integration Suite - B2B Scenario Transactions",
+      "description": "",
+      "type": "table",
+      "dashboard_tab_id": "dashboard-mwm304vy-r8pn7j",
+      "source": "sap-b2b-transactions",
+      "timespan": {
+        "amount": 1,
+        "unit": "month"
+      },
+      "start_date": "2026-10-25 13:34:28",
+      "end_date": "2026-11-25 13:34:28",
+      "dimension": null,
+      "measure": {
+        "type": "count",
+        "column": "*"
+      },
+      "search": "",
+      "time_grain": "day",
+      "columns": [
+        "sender_trading_partner_name",
+        "receiver_trading_partner_name",
+        "overall_status",
+        "doc_id",
+        "transaction_document_type",
+        "interchange_name",
+        "interchange_direction",
+        "sender_interchange_control_number",
+        "receiver_interchange_control_number",
+        "receiver_message_number",
+        "sender_message_type",
+        "receiver_message_type",
+        "sender_document_standard",
+        "receiver_document_standard",
+        "sender_adapter_type",
+        "receiver_adapter_type",
+        "agreed_sender_identifier_at_sender_side",
+        "agreed_sender_identifier_qualifier_at_sender_side",
+        "agreed_sender_identifier_at_receiver_side",
+        "agreed_sender_identifier_qualifier_at_receiver_side",
+        "agreed_receiver_identifier_at_sender_side",
+        "agreed_receiver_identifier_qualifier_at_sender_side",
+        "agreed_receiver_identifier_at_receiver_side",
+        "agreed_receiver_identifier_qualifier_at_receiver_side",
+        "processing_status",
+        "transaction_activity_type",
+        "relation_type",
+        "is_bulk",
+        "resend_allowed",
+        "retry_allowed",
+        "receiver_functional_ack_status",
+        "receiver_technical_ack_status",
+        "document_creation_time",
+        "started_at",
+        "ended_at",
+        "error_details_json",
+        "access_group",
+        "extraction_ts"
+      ],
+      "sort": {
+        "column": "extraction_ts",
+        "direction": "desc",
+        "fields": [
+          {
+            "column": "extraction_ts",
+            "direction": "desc"
+          }
+        ]
+      },
+      "limit": 50,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [],
+      "layout": {
+        "col_span": 12,
+        "row_span": 8,
+        "row_break_before": true,
+        "col_start": 1,
+        "row_start": 1
+      },
+      "order": 0,
+      "updated_at": "2026-11-27T17:32:52.020811",
+      "created_at": "2026-11-18T16:20:57.044279"
+    },
+    {
+      "id": "widget-25e903a154aa",
+      "title": "SAP Integration Suite - B2B Processing Events",
+      "description": "",
+      "type": "table",
+      "dashboard_tab_id": "dashboard-mwm304vy-r8pn7j",
+      "source": "sap-b2b-processing-events",
+      "timespan": {
+        "amount": 1,
+        "unit": "month"
+      },
+      "start_date": "2026-10-18 16:22:37",
+      "end_date": "2026-11-18 16:22:37",
+      "dimension": null,
+      "measure": {
+        "type": "count",
+        "column": "*"
+      },
+      "search": "",
+      "time_grain": "day",
+      "columns": [
+        "doc_id",
+        "event_id",
+        "event_type",
+        "event_date",
+        "monitoring_type",
+        "monitoring_id",
+        "access_group",
+        "extraction_ts"
+      ],
+      "sort": {
+        "column": "extraction_ts",
+        "direction": "desc",
+        "fields": [
+          {
+            "column": "extraction_ts",
+            "direction": "desc"
+          }
+        ]
+      },
+      "limit": 100,
+      "layout": {
+        "col_span": 12,
+        "row_span": 8,
+        "row_break_before": true,
+        "col_start": 1,
+        "row_start": 9
+      },
+      "order": 1,
+      "updated_at": "2026-11-27T17:32:52.020811",
+      "created_at": "2026-11-18T16:22:25.487049"
+    },
+    {
+      "id": "widget-3779e3b8cacc",
+      "title": "SAP Integration Suite - B2B IFlow Logs",
+      "description": "",
+      "type": "table",
+      "dashboard_tab_id": "dashboard-mwm304vy-r8pn7j",
+      "source": "sap-cpi-logs",
+      "timespan": {
+        "amount": 4,
+        "unit": "month"
+      },
+      "start_date": "2026-07-18 17:19:41",
+      "end_date": "2026-11-18 17:19:41",
+      "dimension": null,
+      "measure": {
+        "type": "count",
+        "column": "*"
+      },
+      "search": "integration_flow_name CONTAINS 'B2B'",
+      "time_grain": "day",
+      "columns": [
+        "message_guid",
+        "correlation_id",
+        "integration_flow_name",
+        "status",
+        "application_message_id",
+        "log_start_ts",
+        "log_end_ts",
+        "error_details",
+        "access_group",
+        "extraction_ts"
+      ],
+      "sort": {
+        "column": "extraction_ts",
+        "direction": "desc",
+        "fields": [
+          {
+            "column": "extraction_ts",
+            "direction": "desc"
+          }
+        ]
+      },
+      "limit": 100,
+      "layout": {
+        "col_span": 12,
+        "row_span": 8,
+        "row_break_before": true,
+        "col_start": 1,
+        "row_start": 17
+      },
+      "order": 2,
+      "updated_at": "2026-11-27T17:32:52.020811",
+      "created_at": "2026-11-18T16:23:41.015158"
+    },
+    {
+      "id": "widget-f2192239d8d1",
+      "title": "B2B IFlow Statuses",
+      "description": "IFlow statuses in the last 24 hours",
+      "type": "pie",
+      "dashboard_tab_id": "dashboard-mwm304vy-r8pn7j",
+      "source": "sap-cpi-logs",
+      "timespan": {
+        "amount": 24,
+        "unit": "hour"
+      },
+      "start_date": "2026-11-24 16:59:17",
+      "end_date": "2026-11-25 16:59:17",
+      "dimension": "status",
+      "measure": {
+        "column": "*",
+        "type": "count"
+      },
+      "search": "integration_flow_name LIKE \"%B2B%\"",
+      "time_grain": "day",
+      "columns": [],
+      "sort": {
+        "column": "value",
+        "direction": "desc"
+      },
+      "limit": 5,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [],
+      "layout": {
+        "col_span": 3,
+        "row_span": 4,
+        "row_break_before": true,
+        "col_start": 1,
+        "row_start": 25
+      },
+      "order": 3,
+      "updated_at": "2026-11-27T17:32:52.020811",
+      "created_at": "2026-11-20T12:12:55.494754"
+    },
+    {
+      "id": "widget-f4da0ee360d9",
+      "title": "SAP Integration Suite - B2B Scenario Statuses",
+      "description": "",
+      "type": "trend",
+      "dashboard_tab_id": "dashboard-mwm304vy-r8pn7j",
+      "source": "sap-b2b-transactions",
+      "timespan": {
+        "amount": 6,
+        "unit": "month"
+      },
+      "start_date": "2026-05-25 16:59:11",
+      "end_date": "2026-11-25 16:59:11",
+      "dimension": "started_at",
+      "measure": {
+        "column": "*",
+        "type": "count"
+      },
+      "search": "",
+      "time_grain": "week",
+      "columns": [],
+      "sort": {
+        "column": "dimension",
+        "direction": "asc"
+      },
+      "limit": null,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [
+        {
+          "id": "series-mwuy1p77-7xp9l5",
+          "name": "COMPLETED",
+          "search": "overall_status = \"COMPLETED\"",
+          "color": "#16A34A"
+        },
+        {
+          "id": "series-mwuynfvf-xdor43",
+          "name": "FAILED",
+          "search": "overall_status = \"FAILED\"",
+          "color": "#DC2626"
+        },
+        {
+          "id": "series-mwuyo6th-2n8ibe",
+          "name": "OTHER",
+          "search": "(overall_status != 'COMPLETED') AND (overall_status != 'FAILED')",
+          "color": "#EA580C"
+        }
+      ],
+      "layout": {
+        "col_span": 9,
+        "row_span": 8,
+        "row_break_before": false,
+        "col_start": 4,
+        "row_start": 25
+      },
+      "order": 4,
+      "updated_at": "2026-11-27T17:32:52.020811",
+      "created_at": "2026-11-18T17:37:34.028714"
+    },
+    {
+      "id": "widget-aaa5dacccd08",
+      "title": "B2B Scenarios - All Transactions",
+      "description": "A count of all transactions in SAP Integration Suite in the last 24 hours",
+      "type": "metric",
+      "dashboard_tab_id": "dashboard-mwm304vy-r8pn7j",
+      "source": "sap-b2b-transactions",
+      "timespan": {
+        "amount": 24,
+        "unit": "hour"
+      },
+      "start_date": "2026-11-24 16:59:23",
+      "end_date": "2026-11-25 16:59:23",
+      "dimension": null,
+      "measure": {
+        "column": "*",
+        "type": "count"
+      },
+      "search": "",
+      "time_grain": "day",
+      "columns": [],
+      "sort": {
+        "column": "dimension",
+        "direction": "desc"
+      },
+      "limit": 1,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [],
+      "layout": {
+        "col_span": 3,
+        "row_span": 4,
+        "row_break_before": false,
+        "col_start": 1,
+        "row_start": 29
+      },
+      "order": 5,
+      "updated_at": "2026-11-27T17:32:52.020811",
+      "created_at": "2026-11-24T15:22:47.093291"
+    },
+    {
+      "id": "widget-d38bb2ad4539",
+      "title": "Integration Suite - Outbound Trading Partners",
+      "description": "",
+      "type": "bar",
+      "dashboard_tab_id": "dashboard-mwm304vy-r8pn7j",
+      "source": "sap-b2b-transactions",
+      "timespan": {
+        "amount": 1,
+        "unit": "month"
+      },
+      "start_date": "2026-10-27 16:38:11",
+      "end_date": "2026-11-27 16:38:11",
+      "dimension": "receiver_trading_partner_name",
+      "measure": {
+        "column": "*",
+        "type": "count"
+      },
+      "search": "interchange_direction = \"OUT\"",
+      "time_grain": "day",
+      "columns": [],
+      "sort": {
+        "column": "value",
+        "direction": "desc"
+      },
+      "limit": 100,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [],
+      "layout": {
+        "col_span": 12,
+        "row_span": 5,
+        "row_break_before": true,
+        "col_start": 1,
+        "row_start": 33
+      },
+      "order": 6,
+      "updated_at": "2026-11-27T17:32:52.020811",
+      "created_at": "2026-11-20T15:05:23.414129"
+    },
+    {
+      "id": "widget-bc16fcdfec93",
+      "title": "Integration Suite - Inbound Trading Partners",
+      "description": "",
+      "type": "bar",
+      "dashboard_tab_id": "dashboard-mwm304vy-r8pn7j",
+      "source": "sap-b2b-transactions",
+      "timespan": {
+        "amount": 1,
+        "unit": "month"
+      },
+      "start_date": "2026-10-24 15:38:24",
+      "end_date": "2026-11-24 15:38:24",
+      "dimension": "sender_trading_partner_name",
+      "measure": {
+        "column": "*",
+        "type": "count"
+      },
+      "search": "interchange_direction = \"IN\"",
+      "time_grain": "day",
+      "columns": [],
+      "sort": {
+        "column": "value",
+        "direction": "desc"
+      },
+      "limit": 100,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "layout": {
+        "col_span": 12,
+        "row_span": 5,
+        "row_break_before": true,
+        "col_start": 1,
+        "row_start": 38
+      },
+      "order": 7,
+      "updated_at": "2026-11-27T17:32:52.020811",
+      "created_at": "2026-11-20T15:02:17.413931"
+    },
+    {
+      "id": "widget-e0a7d4cc540a",
+      "title": "SAP Transactions",
+      "description": "",
+      "type": "metric",
+      "dashboard_tab_id": "dashboard-mwz1ps2j-8klqjf",
+      "source": "sap-b2b-transactions",
+      "timespan": {
+        "amount": 7,
+        "unit": "day"
+      },
+      "start_date": "2026-11-20 17:34:55",
+      "end_date": "2026-11-27 17:34:55",
+      "dimension": null,
+      "measure": {
+        "column": "*",
+        "type": "count"
+      },
+      "search": "",
+      "time_grain": "day",
+      "columns": [],
+      "sort": {
+        "column": "dimension",
+        "direction": "desc"
+      },
+      "limit": 1,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [],
+      "layout": {
+        "col_span": 4,
+        "row_span": 4,
+        "row_break_before": true,
+        "col_start": 1,
+        "row_start": 1
+      },
+      "order": 8,
+      "updated_at": "2026-11-27T17:34:55.222540",
+      "created_at": "2026-11-27T13:58:00.135458"
+    },
+    {
+      "id": "widget-cfacad99f98b",
+      "title": "XSJ Transactions",
+      "description": "",
+      "type": "metric",
+      "dashboard_tab_id": "dashboard-mwz1ps2j-8klqjf",
+      "source": "xsj-logs",
+      "timespan": {
+        "amount": 7,
+        "unit": "day"
+      },
+      "start_date": "2026-11-20 17:34:48",
+      "end_date": "2026-11-27 17:34:48",
+      "dimension": null,
+      "measure": {
+        "column": "*",
+        "type": "count"
+      },
+      "search": "",
+      "time_grain": "day",
+      "columns": [],
+      "sort": {
+        "column": "dimension",
+        "direction": "desc"
+      },
+      "limit": 1,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [],
+      "layout": {
+        "col_span": 4,
+        "row_span": 4,
+        "row_break_before": false,
+        "col_start": 4,
+        "row_start": 1
+      },
+      "order": 9,
+      "updated_at": "2026-11-27T17:34:48.137209",
+      "created_at": "2026-11-27T13:58:24.728543"
+    },
+    {
+      "id": "widget-4b74cf296f1b",
+      "title": "All B2B Transactions",
+      "description": "",
+      "type": "metric",
+      "dashboard_tab_id": "dashboard-mwz1ps2j-8klqjf",
+      "source": "advanced-source-08d47160d7",
+      "timespan": {
+        "amount": 7,
+        "unit": "day"
+      },
+      "start_date": "2026-11-20 17:35:11",
+      "end_date": "2026-11-27 17:35:11",
+      "dimension": null,
+      "measure": {
+        "type": "count",
+        "column": "*"
+      },
+      "search": "",
+      "time_grain": "day",
+      "columns": [],
+      "sort": {
+        "column": "dimension",
+        "direction": "desc"
+      },
+      "limit": 1,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [],
+      "layout": {
+        "col_span": 4,
+        "row_span": 4,
+        "row_break_before": false
+      },
+      "order": 10,
+      "updated_at": "2026-11-27T17:35:11.670415",
+      "created_at": "2026-11-27T17:18:50.739992"
+    },
+    {
+      "id": "widget-019929090f8d",
+      "title": "B2B Error Per Environment",
+      "description": "",
+      "type": "trend",
+      "dashboard_tab_id": "dashboard-mwz1ps2j-8klqjf",
+      "source": "advanced-source-08d47160d7",
+      "timespan": {
+        "amount": 6,
+        "unit": "month"
+      },
+      "start_date": "2026-05-27 17:35:30",
+      "end_date": "2026-11-27 17:35:30",
+      "dimension": "event_ts",
+      "measure": {
+        "type": "count",
+        "column": "*"
+      },
+      "search": "status_or_detail CONTAINS \"Error\" OR status_or_detail = \"FAILED\"",
+      "time_grain": "week",
+      "columns": [],
+      "sort": {
+        "column": "dimension",
+        "direction": "asc"
+      },
+      "limit": null,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [
+        {
+          "id": "series-mwz99dp4-lyep8j",
+          "name": "SAP CPI",
+          "search": "source_name CONTAINS \"sap\"",
+          "color": "#DC2626"
+        },
+        {
+          "id": "series-mwz9c4nv-1xt16f",
+          "name": "XSJ",
+          "search": "source_name CONTAINS \"xsj\"",
+          "color": "#CA8A04"
+        }
+      ],
+      "layout": {
+        "col_span": 12,
+        "row_span": 6,
+        "row_break_before": true,
+        "col_start": 1,
+        "row_start": 5
+      },
+      "order": 11,
+      "updated_at": "2026-11-27T17:35:30.459809",
+      "created_at": "2026-11-27T17:00:28.168356"
+    },
+    {
+      "id": "widget-328d74235894",
+      "title": "B2B All Transactions",
+      "description": "",
+      "type": "trend",
+      "dashboard_tab_id": "dashboard-mwz1ps2j-8klqjf",
+      "source": "advanced-source-08d47160d7",
+      "timespan": {
+        "amount": 6,
+        "unit": "month"
+      },
+      "start_date": "2026-05-27 17:34:19",
+      "end_date": "2026-11-27 17:34:19",
+      "dimension": "event_ts",
+      "measure": {
+        "type": "count",
+        "column": "*"
+      },
+      "search": "",
+      "time_grain": "week",
+      "columns": [],
+      "sort": {
+        "column": "dimension",
+        "direction": "asc"
+      },
+      "limit": null,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [
+        {
+          "id": "series-mwz9f7c5-sbwrx9",
+          "name": "B2B Transactions",
+          "search": "status_or_detail CONTAINS \"\"",
+          "color": "#2563EB"
+        }
+      ],
+      "layout": {
+        "col_span": 12,
+        "row_span": 6,
+        "row_break_before": true,
+        "col_start": 1,
+        "row_start": 11
+      },
+      "order": 12,
+      "updated_at": "2026-11-27T17:34:19.797535",
+      "created_at": "2026-11-27T17:32:49.113551"
+    }
+  ]
+}

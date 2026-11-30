@@ -1,0 +1,25 @@
+{
+  "advanced_sources": [
+    {
+      "id": "advanced-source-08d47160d7",
+      "key": "advanced-source-08d47160d7",
+      "label": "SAP All Transactions",
+      "name": "SAP All Transactions",
+      "description": "",
+      "updated_at": "2026-11-27T16:59:59.137399",
+      "created_at": "2026-11-27T16:59:59.137399",
+      "advanced_type": "sql_query",
+      "sql_query": "SELECT CAST(xsj.log_ts AS TIMESTAMP) AS event_ts, CAST(xsj.log_details AS VARCHAR) AS status_or_detail, 'xsj-logs' AS source_name FROM optima.b2b.\"xsj_logs_vw\" xsj UNION ALL SELECT CAST(sap.started_at AS TIMESTAMP) AS event_ts, CAST(sap.overall_status AS VARCHAR) AS status_or_detail, 'sap-b2b-transactions' AS source_name FROM optima.sap.\"cpi_b2b_vw\" sap",
+      "columns": [
+        "event_ts",
+        "status_or_detail",
+        "source_name"
+      ],
+      "timestamp_column": "event_ts",
+      "lookback_amount": 24,
+      "lookback_unit": "hour",
+      "left_source_key": "",
+      "right_source_key": ""
+    }
+  ]
+}
