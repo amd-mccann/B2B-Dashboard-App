@@ -84,7 +84,7 @@
         "row_start": 1
       },
       "order": 0,
-      "updated_at": "2026-11-27T17:32:52.020811",
+      "updated_at": "2026-11-30T14:04:20.410712",
       "created_at": "2026-11-18T16:20:57.044279"
     },
     {
@@ -136,7 +136,7 @@
         "row_start": 9
       },
       "order": 1,
-      "updated_at": "2026-11-27T17:32:52.020811",
+      "updated_at": "2026-11-30T14:04:20.410712",
       "created_at": "2026-11-18T16:22:25.487049"
     },
     {
@@ -190,7 +190,7 @@
         "row_start": 17
       },
       "order": 2,
-      "updated_at": "2026-11-27T17:32:52.020811",
+      "updated_at": "2026-11-30T14:04:20.410712",
       "created_at": "2026-11-18T16:23:41.015158"
     },
     {
@@ -232,7 +232,7 @@
         "row_start": 25
       },
       "order": 3,
-      "updated_at": "2026-11-27T17:32:52.020811",
+      "updated_at": "2026-11-30T14:04:20.410712",
       "created_at": "2026-11-20T12:12:55.494754"
     },
     {
@@ -293,7 +293,7 @@
         "row_start": 25
       },
       "order": 4,
-      "updated_at": "2026-11-27T17:32:52.020811",
+      "updated_at": "2026-11-30T14:04:20.410712",
       "created_at": "2026-11-18T17:37:34.028714"
     },
     {
@@ -335,7 +335,7 @@
         "row_start": 29
       },
       "order": 5,
-      "updated_at": "2026-11-27T17:32:52.020811",
+      "updated_at": "2026-11-30T14:04:20.410712",
       "created_at": "2026-11-24T15:22:47.093291"
     },
     {
@@ -377,7 +377,7 @@
         "row_start": 33
       },
       "order": 6,
-      "updated_at": "2026-11-27T17:32:52.020811",
+      "updated_at": "2026-11-30T14:04:20.410712",
       "created_at": "2026-11-20T15:05:23.414129"
     },
     {
@@ -416,50 +416,8 @@
         "row_start": 38
       },
       "order": 7,
-      "updated_at": "2026-11-27T17:32:52.020811",
+      "updated_at": "2026-11-30T14:04:20.410712",
       "created_at": "2026-11-20T15:02:17.413931"
-    },
-    {
-      "id": "widget-e0a7d4cc540a",
-      "title": "SAP Transactions",
-      "description": "",
-      "type": "metric",
-      "dashboard_tab_id": "dashboard-mwz1ps2j-8klqjf",
-      "source": "sap-b2b-transactions",
-      "timespan": {
-        "amount": 7,
-        "unit": "day"
-      },
-      "start_date": "2026-11-20 17:34:55",
-      "end_date": "2026-11-27 17:34:55",
-      "dimension": null,
-      "measure": {
-        "column": "*",
-        "type": "count"
-      },
-      "search": "",
-      "time_grain": "day",
-      "columns": [],
-      "sort": {
-        "column": "dimension",
-        "direction": "desc"
-      },
-      "limit": 1,
-      "bucket_limit_enabled": false,
-      "bucket_limit": null,
-      "trend_display_mode": "standard",
-      "trend_visualization": "line",
-      "trend_series": [],
-      "layout": {
-        "col_span": 4,
-        "row_span": 4,
-        "row_break_before": true,
-        "col_start": 1,
-        "row_start": 1
-      },
-      "order": 8,
-      "updated_at": "2026-11-27T17:34:55.222540",
-      "created_at": "2026-11-27T13:58:00.135458"
     },
     {
       "id": "widget-cfacad99f98b",
@@ -472,8 +430,8 @@
         "amount": 7,
         "unit": "day"
       },
-      "start_date": "2026-11-20 17:34:48",
-      "end_date": "2026-11-27 17:34:48",
+      "start_date": "2026-11-23 14:04:00",
+      "end_date": "2026-11-30 14:04:00",
       "dimension": null,
       "measure": {
         "column": "*",
@@ -493,15 +451,99 @@
       "trend_visualization": "line",
       "trend_series": [],
       "layout": {
-        "col_span": 4,
+        "col_span": 3,
+        "row_span": 4,
+        "row_break_before": true,
+        "col_start": 1,
+        "row_start": 1
+      },
+      "order": 8,
+      "updated_at": "2026-11-30T14:04:20.410712",
+      "created_at": "2026-11-27T13:58:24.728543"
+    },
+    {
+      "id": "widget-64cf53c7c123",
+      "title": "XAP Transactions",
+      "description": "",
+      "type": "metric",
+      "dashboard_tab_id": "dashboard-mwz1ps2j-8klqjf",
+      "source": "xap-logs",
+      "timespan": {
+        "amount": 7,
+        "unit": "day"
+      },
+      "start_date": "2026-11-23 14:04:02",
+      "end_date": "2026-11-30 14:04:02",
+      "dimension": null,
+      "measure": {
+        "column": "*",
+        "type": "count"
+      },
+      "search": "",
+      "time_grain": "day",
+      "columns": [],
+      "sort": {
+        "column": "dimension",
+        "direction": "desc"
+      },
+      "limit": 1,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [],
+      "layout": {
+        "col_span": 3,
         "row_span": 4,
         "row_break_before": false,
         "col_start": 4,
         "row_start": 1
       },
       "order": 9,
-      "updated_at": "2026-11-27T17:34:48.137209",
-      "created_at": "2026-11-27T13:58:24.728543"
+      "updated_at": "2026-11-30T14:04:20.410712",
+      "created_at": "2026-11-30T14:02:47.329061"
+    },
+    {
+      "id": "widget-e0a7d4cc540a",
+      "title": "SAP Transactions",
+      "description": "",
+      "type": "metric",
+      "dashboard_tab_id": "dashboard-mwz1ps2j-8klqjf",
+      "source": "sap-b2b-transactions",
+      "timespan": {
+        "amount": 7,
+        "unit": "day"
+      },
+      "start_date": "2026-11-23 14:04:05",
+      "end_date": "2026-11-30 14:04:05",
+      "dimension": null,
+      "measure": {
+        "column": "*",
+        "type": "count"
+      },
+      "search": "",
+      "time_grain": "day",
+      "columns": [],
+      "sort": {
+        "column": "dimension",
+        "direction": "desc"
+      },
+      "limit": 1,
+      "bucket_limit_enabled": false,
+      "bucket_limit": null,
+      "trend_display_mode": "standard",
+      "trend_visualization": "line",
+      "trend_series": [],
+      "layout": {
+        "col_span": 3,
+        "row_span": 4,
+        "row_break_before": false,
+        "col_start": 7,
+        "row_start": 1
+      },
+      "order": 10,
+      "updated_at": "2026-11-30T14:04:20.410712",
+      "created_at": "2026-11-27T13:58:00.135458"
     },
     {
       "id": "widget-4b74cf296f1b",
@@ -514,8 +556,8 @@
         "amount": 7,
         "unit": "day"
       },
-      "start_date": "2026-11-20 17:35:11",
-      "end_date": "2026-11-27 17:35:11",
+      "start_date": "2026-11-23 14:04:32",
+      "end_date": "2026-11-30 14:04:32",
       "dimension": null,
       "measure": {
         "type": "count",
@@ -535,12 +577,14 @@
       "trend_visualization": "line",
       "trend_series": [],
       "layout": {
-        "col_span": 4,
+        "col_span": 3,
         "row_span": 4,
-        "row_break_before": false
+        "row_break_before": false,
+        "col_start": 10,
+        "row_start": 1
       },
-      "order": 10,
-      "updated_at": "2026-11-27T17:35:11.670415",
+      "order": 11,
+      "updated_at": "2026-11-30T14:04:32.449539",
       "created_at": "2026-11-27T17:18:50.739992"
     },
     {
@@ -554,8 +598,8 @@
         "amount": 6,
         "unit": "month"
       },
-      "start_date": "2026-05-27 17:35:30",
-      "end_date": "2026-11-27 17:35:30",
+      "start_date": "2026-05-30 14:05:16",
+      "end_date": "2026-11-30 14:05:16",
       "dimension": "event_ts",
       "measure": {
         "type": "count",
@@ -584,6 +628,12 @@
           "id": "series-mwz9c4nv-1xt16f",
           "name": "XSJ",
           "search": "source_name CONTAINS \"xsj\"",
+          "color": "#DB2777"
+        },
+        {
+          "id": "series-mx3catw8-3al41l",
+          "name": "XAP",
+          "search": "source_name CONTAINS \"xap\"",
           "color": "#CA8A04"
         }
       ],
@@ -594,8 +644,8 @@
         "col_start": 1,
         "row_start": 5
       },
-      "order": 11,
-      "updated_at": "2026-11-27T17:35:30.459809",
+      "order": 12,
+      "updated_at": "2026-11-30T14:05:16.795340",
       "created_at": "2026-11-27T17:00:28.168356"
     },
     {
@@ -609,8 +659,8 @@
         "amount": 6,
         "unit": "month"
       },
-      "start_date": "2026-05-27 17:34:19",
-      "end_date": "2026-11-27 17:34:19",
+      "start_date": "2026-05-30 14:05:43",
+      "end_date": "2026-11-30 14:05:43",
       "dimension": "event_ts",
       "measure": {
         "type": "count",
@@ -643,8 +693,8 @@
         "col_start": 1,
         "row_start": 11
       },
-      "order": 12,
-      "updated_at": "2026-11-27T17:34:19.797535",
+      "order": 13,
+      "updated_at": "2026-11-30T14:05:43.724048",
       "created_at": "2026-11-27T17:32:49.113551"
     }
   ]

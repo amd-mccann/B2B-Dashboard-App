@@ -3043,6 +3043,34 @@
       grid-column: 1 / -1;
     }
 
+    .advanced-source-source-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .advanced-source-source-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(120px, 160px) auto;
+      gap: 8px;
+      align-items: end;
+      padding: 8px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: color-mix(in srgb, var(--card) 96%, var(--info-bg));
+    }
+
+    .advanced-source-source-row-remove {
+      min-height: 34px;
+      padding: 6px 10px;
+      font-size: 12px;
+    }
+
+    .advanced-source-source-row-remove:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
     .advanced-source-builder-actions {
       display: flex;
       align-items: center;
@@ -5953,24 +5981,11 @@
                 <div class="notification-secret-note">
                   SQL Query mode builds the advanced source from your exact SELECT/UNION SQL. Use only configured Source Tables.
                 </div>
-                <div class="advanced-source-builder-grid" style="margin-bottom: 8px;">
-                  <div class="field">
-                    <label for="advancedSourceSourceTableA">Source table A</label>
-                    <select id="advancedSourceSourceTableA"></select>
-                  </div>
-                  <div class="field">
-                    <label for="advancedSourceAliasA">Alias A</label>
-                    <input id="advancedSourceAliasA" type="text" value="a" placeholder="a">
-                  </div>
-                  <div class="field">
-                    <label for="advancedSourceSourceTableB">Source table B</label>
-                    <select id="advancedSourceSourceTableB"></select>
-                  </div>
-                  <div class="field">
-                    <label for="advancedSourceAliasB">Alias B</label>
-                    <input id="advancedSourceAliasB" type="text" value="b" placeholder="b">
-                  </div>
-                  <div class="field full">
+                <div class="field full" style="margin-bottom: 8px;">
+                  <label>Source tables</label>
+                  <div id="advancedSourceTableRows" class="advanced-source-source-rows"></div>
+                  <div class="advanced-source-builder-actions" style="justify-content: flex-start; margin-top: 8px;">
+                    <button id="addAdvancedSourceTableRowButton" class="secondary small-button" type="button">+ Add source table</button>
                     <button id="generateAdvancedSourceSqlTemplateButton" class="secondary small-button" type="button">Generate SQL template from selected sources</button>
                   </div>
                 </div>
@@ -8782,10 +8797,51 @@ SELECT ... FROM optima.sap."view_b" b"></textarea>
       renderDataSourceSchemaPreview();
     }
 
-    function populateAdvancedSourceUnionSourceOptions(selectedSourceA = '', selectedSourceB = '') {
-      const sourceSelectA = document.getElementById('advancedSourceSourceTableA');
-      const sourceSelectB = document.getElementById('advancedSourceSourceTableB');
-      if (!sourceSelectA || !sourceSelectB) {
+    const ADVANCED_SOURCE_MIN_TABLE_ROWS = 2;
+
+    function getAdvancedSourceDefaultAlias(index = 0) {
+      const normalizedIndex = Math.max(0, Number(index) || 0);
+      if (normalizedIndex < 26) {
+        return String.fromCharCode(97 + normalizedIndex);
+      }
+      return `s${normalizedIndex + 1}`;
+    }
+
+    function getAdvancedSourceTableRows() {
+      const rowsContainer = document.getElementById('advancedSourceTableRows');
+      if (!rowsContainer) {
+        return [];
+      }
+
+      return Array.from(rowsContainer.querySelectorAll('.advanced-source-source-row')).map((rowEl, index) => {
+        const sourceSelect = rowEl.querySelector('[data-advanced-source-key]');
+        const aliasInput = rowEl.querySelector('[data-advanced-source-alias]');
+        return {
+          source_key: String(sourceSelect?.value || '').trim(),
+          alias: normalizeAdvancedSourceAlias(aliasInput?.value, getAdvancedSourceDefaultAlias(index))
+        };
+      });
+    }
+
+    function syncAdvancedSourceRemoveButtonsState() {
+      const rowsContainer = document.getElementById('advancedSourceTableRows');
+      if (!rowsContainer) {
+        return;
+      }
+
+      const removeButtons = Array.from(rowsContainer.querySelectorAll('.advanced-source-source-row-remove'));
+      const shouldDisableRemove = removeButtons.length <= ADVANCED_SOURCE_MIN_TABLE_ROWS;
+      removeButtons.forEach(button => {
+        button.disabled = shouldDisableRemove;
+        button.title = shouldDisableRemove
+          ? `At least ${ADVANCED_SOURCE_MIN_TABLE_ROWS} source tables are required.`
+          : 'Remove this source table';
+      });
+    }
+
+    function renderAdvancedSourceTableRows(rows = []) {
+      const rowsContainer = document.getElementById('advancedSourceTableRows');
+      if (!rowsContainer) {
         return;
       }
 
@@ -8794,14 +8850,118 @@ SELECT ... FROM optima.sap."view_b" b"></textarea>
         `<option value="${escapeHtml(source.key)}">${escapeHtml(source.label)}</option>`
       ).join('');
 
-      [sourceSelectA, sourceSelectB].forEach(select => {
-        select.innerHTML = sourceOptionsHtml;
+      const sourceRows = Array.isArray(rows) ? [...rows] : [];
+      while (sourceRows.length < ADVANCED_SOURCE_MIN_TABLE_ROWS) {
+        sourceRows.push({
+          source_key: sources[sourceRows.length]?.key || sources[0]?.key || '',
+          alias: getAdvancedSourceDefaultAlias(sourceRows.length)
+        });
+      }
+
+      rowsContainer.innerHTML = sourceRows.map((row, index) => {
+        const selectedSourceKey = String(
+          row?.source_key
+          || row?.sourceKey
+          || row?.key
+          || ''
+        ).trim();
+        const alias = normalizeAdvancedSourceAlias(row?.alias, getAdvancedSourceDefaultAlias(index));
+        const isRemoveDisabled = sourceRows.length <= ADVANCED_SOURCE_MIN_TABLE_ROWS;
+
+        return `
+          <div class="advanced-source-source-row" data-advanced-source-row-index="${index}">
+            <div class="field">
+              <label>Source table ${index + 1}</label>
+              <select data-advanced-source-key onchange="resetAdvancedSourceSqlValidationState({ preservePreview: true })">
+                ${sourceOptionsHtml}
+              </select>
+            </div>
+            <div class="field">
+              <label>Alias ${index + 1}</label>
+              <input
+                data-advanced-source-alias
+                type="text"
+                value="${escapeHtml(alias)}"
+                placeholder="${escapeHtml(getAdvancedSourceDefaultAlias(index))}"
+                oninput="resetAdvancedSourceSqlValidationState({ preservePreview: true })"
+              >
+            </div>
+            <button
+              class="secondary advanced-source-source-row-remove"
+              type="button"
+              ${isRemoveDisabled ? 'disabled' : ''}
+              onclick="removeAdvancedSourceTableRow(${index})"
+              title="${isRemoveDisabled ? `At least ${ADVANCED_SOURCE_MIN_TABLE_ROWS} source tables are required.` : 'Remove this source table'}"
+            >Remove</button>
+          </div>
+        `;
+      }).join('');
+
+      Array.from(rowsContainer.querySelectorAll('[data-advanced-source-key]')).forEach((selectEl, index) => {
+        const preferredSource = String(
+          sourceRows[index]?.source_key
+          || sourceRows[index]?.sourceKey
+          || sourceRows[index]?.key
+          || ''
+        ).trim();
+        const fallbackSource = sources[index]?.key || sources[0]?.key || '';
+        setSelectToValidValue(selectEl, preferredSource || fallbackSource);
       });
 
-      const fallbackSourceA = selectedSourceA || sources[0]?.key || '';
-      const fallbackSourceB = selectedSourceB || sources[1]?.key || sources[0]?.key || '';
-      setSelectToValidValue(sourceSelectA, fallbackSourceA);
-      setSelectToValidValue(sourceSelectB, fallbackSourceB);
+      syncAdvancedSourceRemoveButtonsState();
+    }
+
+    function addAdvancedSourceTableRow() {
+      const sourceRows = getAdvancedSourceTableRows();
+      const sources = getPhysicalSourceDefinitions();
+      const nextIndex = sourceRows.length;
+      sourceRows.push({
+        source_key: sources[nextIndex]?.key || sources[0]?.key || '',
+        alias: getAdvancedSourceDefaultAlias(nextIndex)
+      });
+      renderAdvancedSourceTableRows(sourceRows);
+      resetAdvancedSourceSqlValidationState({
+        preservePreview: true
+      });
+    }
+
+    function removeAdvancedSourceTableRow(index) {
+      const sourceRows = getAdvancedSourceTableRows();
+      if (sourceRows.length <= ADVANCED_SOURCE_MIN_TABLE_ROWS) {
+        return;
+      }
+
+      sourceRows.splice(index, 1);
+      renderAdvancedSourceTableRows(sourceRows);
+      resetAdvancedSourceSqlValidationState({
+        preservePreview: true
+      });
+    }
+
+    function populateAdvancedSourceUnionSourceOptions(selectedRows = []) {
+      const sources = getPhysicalSourceDefinitions();
+      const normalizedRows = Array.isArray(selectedRows) && selectedRows.length
+        ? selectedRows.map((row, index) => ({
+          source_key: String(
+            row?.source_key
+            || row?.sourceKey
+            || row?.key
+            || ''
+          ).trim(),
+          alias: normalizeAdvancedSourceAlias(row?.alias, getAdvancedSourceDefaultAlias(index))
+        }))
+        : [
+          {
+            source_key: sources[0]?.key || '',
+            alias: getAdvancedSourceDefaultAlias(0)
+          },
+          {
+            source_key: sources[1]?.key || sources[0]?.key || '',
+            alias: getAdvancedSourceDefaultAlias(1)
+          }
+        ];
+
+      renderAdvancedSourceTableRows(normalizedRows);
     }
 
     function getAdvancedSourceBuilderSqlValidationFingerprint() {
@@ -8900,12 +9060,13 @@ SELECT ... FROM optima.sap."view_b" b"></textarea>
       if (sqlFieldsEl) {
         sqlFieldsEl.classList.remove('widget-field-hidden');
         sqlFieldsEl.querySelectorAll('input, select, textarea, button').forEach(control => {
-          if (control.type !== 'hidden') {
+          if (control.type !== 'hidden' && !control.classList.contains('advanced-source-source-row-remove')) {
             control.disabled = false;
           }
         });
       }
 
+      syncAdvancedSourceRemoveButtonsState();
       setAdvancedSourceSqlValidationMessage('Run Validate & preview before saving. Validation checks SELECT/UNION structure and allowed source-table usage.', 'info');
     }
 
@@ -9128,50 +9289,40 @@ SELECT ... FROM optima.sap."view_b" b"></textarea>
     }
 
     function buildAdvancedSourceSqlTemplate() {
-      const sourceA = String(document.getElementById('advancedSourceSourceTableA')?.value || '').trim();
-      const sourceB = String(document.getElementById('advancedSourceSourceTableB')?.value || '').trim();
-      const aliasA = normalizeAdvancedSourceAlias(document.getElementById('advancedSourceAliasA')?.value, 'a');
-      const aliasB = normalizeAdvancedSourceAlias(document.getElementById('advancedSourceAliasB')?.value, 'b');
-
-      if (!sourceA || !sourceB) {
-        throw new Error('Select both Source table A and Source table B before generating an SQL template.');
+      const sourceRows = getAdvancedSourceTableRows().filter(row => row.source_key);
+      if (sourceRows.length < ADVANCED_SOURCE_MIN_TABLE_ROWS) {
+        throw new Error(`Select at least ${ADVANCED_SOURCE_MIN_TABLE_ROWS} source tables before generating an SQL template.`);
       }
 
-      const sourceAMetadata = getAdvancedSourceSqlTemplateMetadata(sourceA);
-      const sourceBMetadata = getAdvancedSourceSqlTemplateMetadata(sourceB);
+      const segments = sourceRows.map((row, index) => {
+        const alias = normalizeAdvancedSourceAlias(row.alias, getAdvancedSourceDefaultAlias(index));
+        const metadata = getAdvancedSourceSqlTemplateMetadata(row.source_key);
 
-      if (!sourceAMetadata?.tableRef || !sourceBMetadata?.tableRef) {
-        throw new Error('Could not resolve SQL table names for one or both selected sources.');
-      }
+        if (!metadata?.tableRef) {
+          throw new Error(`Could not resolve SQL table name for source "${row.source_key}".`);
+        }
 
-      if (!sourceAMetadata.timestampColumn || !sourceBMetadata.timestampColumn) {
-        throw new Error('Could not infer a timestamp column for one or both selected sources.');
-      }
+        if (!metadata.timestampColumn) {
+          throw new Error(`Could not infer a timestamp column for source "${row.source_key}".`);
+        }
 
-      if (!sourceAMetadata.detailColumn || !sourceBMetadata.detailColumn) {
-        throw new Error('Could not infer a status/detail column for one or both selected sources.');
-      }
+        if (!metadata.detailColumn) {
+          throw new Error(`Could not infer a status/detail column for source "${row.source_key}".`);
+        }
 
-      const sourceATimestampRef = formatAdvancedSourceColumnReference(aliasA, sourceAMetadata.timestampColumn);
-      const sourceBTimestampRef = formatAdvancedSourceColumnReference(aliasB, sourceBMetadata.timestampColumn);
-      const sourceADetailRef = formatAdvancedSourceColumnReference(aliasA, sourceAMetadata.detailColumn);
-      const sourceBDetailRef = formatAdvancedSourceColumnReference(aliasB, sourceBMetadata.detailColumn);
+        const timestampRef = formatAdvancedSourceColumnReference(alias, metadata.timestampColumn);
+        const detailRef = formatAdvancedSourceColumnReference(alias, metadata.detailColumn);
 
-      return [
-        `SELECT`,
-        `  CAST(${sourceATimestampRef} AS TIMESTAMP) AS event_ts,`,
-        `  CAST(${sourceADetailRef} AS VARCHAR) AS status_or_detail,`,
-        `  '${sourceAMetadata.sourceKey}' AS source_name`,
-        `FROM ${sourceAMetadata.tableRef} ${aliasA}`,
-        ``,
-        `UNION ALL`,
-        ``,
-        `SELECT`,
-        `  CAST(${sourceBTimestampRef} AS TIMESTAMP) AS event_ts,`,
-        `  CAST(${sourceBDetailRef} AS VARCHAR) AS status_or_detail,`,
-        `  '${sourceBMetadata.sourceKey}' AS source_name`,
-        `FROM ${sourceBMetadata.tableRef} ${aliasB}`
-      ].join('\n');
+        return [
+          `SELECT`,
+          `  CAST(${timestampRef} AS TIMESTAMP) AS event_ts,`,
+          `  CAST(${detailRef} AS VARCHAR) AS status_or_detail,`,
+          `  '${metadata.sourceKey}' AS source_name`,
+          `FROM ${metadata.tableRef} ${alias}`
+        ].join('\n');
+      });
+
+      return segments.join('\n\nUNION ALL\n\n');
     }
 
     function generateAdvancedSourceSqlTemplateFromSelections() {
@@ -9338,9 +9489,20 @@ SELECT ... FROM optima.sap."view_b" b"></textarea>
         'FROM optima.b2b."xsj_logs_vw" b'
       ].join('\n');
 
-      populateAdvancedSourceUnionSourceOptions(
+      const legacySourceKeys = [
         source?.left_source_key || source?.source_table_a || '',
         source?.right_source_key || source?.source_table_b || ''
+      ].filter(Boolean);
+      const configuredSourceKeys = Array.isArray(source?.source_table_keys)
+        ? source.source_table_keys.filter(Boolean)
+        : [];
+      const sourceKeys = configuredSourceKeys.length ? configuredSourceKeys : legacySourceKeys;
+
+      populateAdvancedSourceUnionSourceOptions(
+        sourceKeys.map((sourceKey, index) => ({
+          source_key: sourceKey,
+          alias: getAdvancedSourceDefaultAlias(index)
+        }))
       );
       populateAdvancedSourceTimestampOptions(Array.isArray(source?.columns) ? source.columns : [], source?.timestamp_column || '');
 
@@ -9349,16 +9511,9 @@ SELECT ... FROM optima.sap."view_b" b"></textarea>
       document.getElementById('advancedSourceDescription').value = String(source?.description || '').trim();
       document.getElementById('advancedSourceLookbackAmount').value = String(Math.max(1, Number(source?.lookback_amount || 24)));
       document.getElementById('advancedSourceLookbackUnit').value = normaliseWidgetTimespanUnit(source?.lookback_unit || 'hour');
-      document.getElementById('advancedSourceAliasA').value = 'a';
-      document.getElementById('advancedSourceAliasB').value = 'b';
       setAdvancedSourceSqlEditorValue(
         String(source?.sql_query || '').trim() || defaultSqlExample
       );
-
-      setSelectToValidValue(document.getElementById('advancedSourceSourceTableA'), source?.left_source_key || source?.source_table_a || '');
-      setSelectToValidValue(document.getElementById('advancedSourceSourceTableB'), source?.right_source_key || source?.source_table_b || '');
-      setSelectToValidValue(document.getElementById('advancedSourceUnionSourceTableA'), source?.left_source_key || source?.source_table_a || '');
-      setSelectToValidValue(document.getElementById('advancedSourceUnionSourceTableB'), source?.right_source_key || source?.source_table_b || '');
 
       document.getElementById('advancedSourceBuilderTitle').textContent = isEditing ? 'Edit advanced source' : 'Create advanced source';
       document.getElementById('advancedSourceBuilderNote').textContent = isEditing
@@ -9382,6 +9537,7 @@ SELECT ... FROM optima.sap."view_b" b"></textarea>
       document.body.classList.add('modal-open');
 
       requestAnimationFrame(() => {
+        syncAdvancedSourceRemoveButtonsState();
         document.getElementById('advancedSourceName')?.focus();
       });
     }
@@ -19455,6 +19611,7 @@ SELECT ... FROM optima.sap."view_b" b"></textarea>
       }
     });
     advancedSourceBuilderOverlayEl?.addEventListener('click', handleAdvancedSourceBuilderOverlayClick);
+    document.getElementById('addAdvancedSourceTableRowButton')?.addEventListener('click', addAdvancedSourceTableRow);
     document.getElementById('generateAdvancedSourceSqlTemplateButton')?.addEventListener('click', generateAdvancedSourceSqlTemplateFromSelections);
     document.getElementById('validateAdvancedSourceSqlButton')?.addEventListener('click', validateAdvancedSourceSqlDraft);
     document.getElementById('advancedSourceSqlQuery')?.addEventListener('input', () => {
